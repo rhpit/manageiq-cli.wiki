@@ -8,8 +8,6 @@ Once all three steps are completed, we will have the finalized list of requireme
 
 ## Desired (_Tentative_) Requirements
 
-This section contains all the desired (_wish list_) requirements for the CLI version 1.0.
-
 1. Provision and teardown virtual machine(s) in providers.
     * Openstack
     * Beaker
@@ -34,4 +32,25 @@ This section contains all the desired (_wish list_) requirements for the CLI ver
 
 ## Final Requirements for Version 1.0
 
-Once all the desired requirements have been reviewed and approved. The final list of requirements will be displayed here for version 1.0.
+1. Provider support for the following providers.
+    * Openstack
+    * Beaker
+    * AWS
+    * Openshift
+2. Provision and teardown resources in the supported providers above.
+3. Create and delete providers.
+4. Networking capabilities.
+    * Create floating IP addresses
+    * Delete floating IP addresses
+    * Attach floating IP address to a cloud providers instance
+    * Detach floating IP address from a cloud providers instance
+5. Cancel an existing provision request.
+6. Validate resources to be provisioned.
+    * Image, size, etc
+7. Query overall status for a provision or teardown request (reporting the requests state)
+    * Provisioning
+    * Provisioned
+    * Deleting
+    * Deleted
+8. Query details for provisioned instance(s).
+    * Hostname, IP address, etc
