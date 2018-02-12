@@ -34,9 +34,7 @@ Once all three steps are completed, we will have the finalized list of requireme
 
 1. Provider support for the following providers.
     * Openstack
-    * Beaker
     * AWS
-    * Openshift
 2. Provision and teardown resources in the supported providers above.
 3. Create and delete providers.
 4. Networking capabilities.
